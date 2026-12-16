@@ -107,10 +107,10 @@
 
 ## Related Awesome Lists
 
-- [Awesome-Computer-Use](https://github.com/s2agi/Awesome-Computer-Use) — Desktop & mobile CUAs, GUI grounding models, OS sandboxes & OSWorld benchmarks.
-- [Awesome-SkyDive](https://github.com/s2agi/Awesome-SkyDive) — OpenAI Skydive & open-source full-duplex desktop agent alternatives.
-- [Awesome-Decision-Models](https://github.com/s2agi/Awesome-Decision-Models) — System One / Decision Models & ultra-fast classifiers/routers.
-- [Awesome-Voice-AI](https://github.com/s2agi/Awesome-Voice-AI) — Ultra-low-latency TTS, real-time voice agents, streaming ASR & omni speech models.
+- [Awesome-Computer-Use](https://github.com/sleep2agi/Awesome-Computer-Use) — Desktop & mobile CUAs, GUI grounding models, OS sandboxes & OSWorld benchmarks.
+- [Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) — OpenAI Skydive & open-source full-duplex desktop agent alternatives.
+- [Awesome-Decision-Models](https://github.com/sleep2agi/Awesome-Decision-Models) — System One / Decision Models & ultra-fast classifiers/routers.
+- [Awesome-Voice-AI](https://github.com/sleep2agi/Awesome-Voice-AI) — Ultra-low-latency TTS, real-time voice agents, streaming ASR & omni speech models.
 
 ---
 

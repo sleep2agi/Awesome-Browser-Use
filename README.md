@@ -1,5 +1,7 @@
 # Awesome Browser Use [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**English** | [简体中文](./README_CN.md)
+
 > A curated list of **Browser-Use Agents**, AI web automation frameworks, MCP & CLI browser drivers, ultra-fast headless & stealth browsers, web data/extraction infra, and web agent benchmarks.
 
 *Last updated: December 2026*
@@ -107,10 +109,10 @@
 
 ## Related Awesome Lists
 
-- [Awesome-Computer-Use](https://github.com/sleep2agi/Awesome-Computer-Use) — Desktop & mobile CUAs, GUI grounding models, OS sandboxes & OSWorld benchmarks.
-- [Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) — OpenAI Skydive & open-source full-duplex desktop agent alternatives.
-- [Awesome-Decision-Models](https://github.com/sleep2agi/Awesome-Decision-Models) — System One / Decision Models & ultra-fast classifiers/routers.
-- [Awesome-Voice-AI](https://github.com/sleep2agi/Awesome-Voice-AI) — Ultra-low-latency TTS, real-time voice agents, streaming ASR & omni speech models.
+- [Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) — OpenAI Skydive & open-source real-time voice + video-streaming desktop agents.
+- [Awesome-Decision-Models](https://github.com/sleep2agi/Awesome-Decision-Models) — System One / Decision Models, single-pass calibrated APIs, open-weight routers & tabular predictors.
+- [Awesome-Voice-AI](https://github.com/sleep2agi/Awesome-Voice-AI) — Ultra-low-latency TTS, voice cloning, real-time voice agents, streaming ASR & omni audio models.
+- [Awesome-Computer-Use](https://github.com/sleep2agi/Awesome-Computer-Use) — Desktop & mobile CUAs, GUI grounding models, OS harnesses, sandboxes & OSWorld benchmarks.
 
 ---
 
@@ -118,4 +120,4 @@
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, contributors have waived all copyright and related rights to this work.
+To the extent possible under law, **Sleep2AGI** and contributors have waived all copyright and related rights to this work.
